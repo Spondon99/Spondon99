@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hey there 👋
 
 <!--
 **Spondon99/Spondon99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+I'm Spondon. I've been a data scientist for 1 year, and currently focusing on jumping into the AI/ML engineering field. I'm based in Dhaka, Bangladesh.
+<br>
+I mostly work on Data, ML and AI stuff - Pandas, PyTorch, LangChain, and currently majorly focused on... 
